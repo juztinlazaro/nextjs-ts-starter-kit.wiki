@@ -8,4 +8,10 @@ command = `next build`
 command = `next export`
 * Produces 100% static app (HTML, CSS, JS): No NodeJS server required.
 * Doesn't work if your app uses API routes, server-side pages or wants to use page revalidations
-* Re-deploy needed for all code and content changes
+* Re-deploy needed for all code and content changes.
+
+## Deployment Steps & Considerations
+* Add page metadata, optimize code, remove, unnecessary dependencies.
+* Use environment variables for variable data (ex. database credentials, API keys...).
+* Do a test build and test the production-ready app locally or on some test server.
+* Deploy
